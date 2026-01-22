@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Run directories
+run/
+
+# Output
+out/
+
+# Logs
+*.log

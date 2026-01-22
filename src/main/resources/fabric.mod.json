@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "triadamira",
+  "version": "${version}",
+  "name": "Triada Mira",
+  "description": "Story-driven Minecraft mod with dialogues and NPCs",
+  "authors": ["sh20fk"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/triadamira/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      {
+        "adapter": "kotlin",
+        "value": "com.sh20fk.triadamira.TriadaMiraMod"
+      }
+    ],
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "com.sh20fk.triadamira.client.TriadaMiraClient"
+      }
+    ]
+  },
+  "mixins": [
+    "triadamira.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-language-kotlin": ">=1.10.10"
+  }
+}
